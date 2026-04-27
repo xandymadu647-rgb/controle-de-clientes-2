@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<, posso te dar um exemplo de comohtml lang="pt-BR seria">
+<head a estrutura HTML básica e algumas>
+    <meta charset="UTF dicas de como-8">
+    <meta name="viewport" content você poderia usar JavaScript para adicionar="width=device-width, initial-scale=1 as funcionalidades. Este exemplo vai te dar.0">
+    <title> a base para começar a construir seu aplicativoControle de Clientes</title>.
+
+**Estrutura HTML (
+    <link rel="stylesheet"index.html):** href="style.css">
+</head>
+<body>
+
+```html
+<!DOCTYPE html>
+    <div class="container">
+        <h1>Cont
+<html lang="pt-BR">
+<headrole de Clientes</h1>
+
+        <>
+    <div class="form-section">
+            <h2>meta charset="UTF-8">
+    <meta nameAdicionar/Editar Cliente</h2>
+            <form id="viewport" content="width=device="customerForm">
+                <input type="hidden-width, initial" id="customerId">
+                <label-scale=1.0">
+    <title>Controle de Clientes</title>
+    <style for="name">Nome:</label>>
+        body {
+
+                <input type="text"            font-family: Arial id="name" required>
+
+                <label, sans-serif;
+            margin for="address">Endereço:</label>
+                <input type="text" id=": 20px;
+            background-color: #f4f4f4;address">
+
+                <label for="email">Email:</label>
+
+        }
+        .container {
+            background                <input type="email" id="email">
+
+                <label for-color: #fff;
+            ="phone">Telefone:</label>
+                <inputpadding: 20px;
+            border-radius: 8px type="tel" id="phone">
+
+                <label for="cpf">;
+            box-shadow: 0 0 10px rgbaCPF:</label>
+                <input type="text" id="cpf">(0, 0, 0, 0.
+
+                <label for="expenses">1);
+            max-width:Gastos (separados por ví 900px;rgula, ex: 100.50, 2
+            margin: auto;
+        }
+        h10.00):</label>
+                <input, h2 {
+            color: #33 type="text" id="expenses">3;
+        }
+        form
+
+                <button type="submit"> div {
+            marginSalvar Cliente</button>
+                -bottom: 15px;
+        }
+<button type="button" id="clear        label {
+            display: block;
+FormButton">Limpar Formul            margin-bottom: 5pxário</button>
+            </form>
+        </div>
+
+        <div;
+            font-weight: bold;
+        }
+        input[ class="list-section">
+            <h2>Lista de Clientes</h2>type="text"],
+        input[type="email"],
+            <input
+        input[type="tel"],
+        input[type="number"],
+        textarea {
+            width: calc(100% - 22px);
+            padding:  type="text" id="searchInput" placeholder="Buscar por nome ou CPF">
+            <table id="customerTable">
+                <thead>
+                    <tr>
+                        <th>Nome</th>10px;
+            border:
+                        <th>Endereço</th>
+ 1px solid #ddd;
+            border-radius                        <th>Email</th>
+                        <th>Tele: 4px;
+            boxfone</th>
+                        <th>CPF</th>
+                        <th>Gastos-sizing: border Total</th>
+                        <th>Ações</th>
+                    </tr>
+-box;
+        }
+        button {
+            background-color: #                </thead>
+                <tbody>
+                    <!--28a74 Clientes serão carregados5;
+            color: white; aqui via JavaScript -->
+                </tbody>
+            </table>
+            padding: 10px 15px
+        </div>
+
+        <div class="summary-section;
+            border: none;
+">
+            <h2>Resumo de Gast            border-radius: 4pxos por Cliente</h2>
+            <ul id="expenses;
+            cursor: pointer;
+Summary">
+                <!-- Resumo será            font-size: 16 carregado aqui via JavaScript -->
+            px;
+        }
+        button</ul>
+        </div>
+    </div>
+
+:hover {
+            background-color: #218838    <script src="script.js"></script>
+</body>
+</html>
+;
+        }
+        table```
+
+**`style.css` {
+            width: 10 (Estilo do Aplicativo)**
+
+```css
+body0%;
+            border-collapse: collapse;
+             {
+    font-family: Arialmargin-top: 20px;
+        }, sans-serif;
+    margin: 20px;
+    
+        table, th, td {background-color: #f4f4f4;
+            border: 1px solid
+    color: #333 #ddd;
+        }
+        ;
+}
+
+.container {
+th, td {
+            padding: 8    max-width: 1000px;px;
+            text-align:
+    margin: 0 auto;
+    background- left;
+        }
+        th {
+            backgroundcolor: #fff;
+    padding-color: #f2f2f2;
+: 20px;
+    box-shadow:         }
+        .summary-section0 0 10px {
+            margin-top:  rgba(0, 0, 30px;
+            0, 0.1);
+    border-radius: 8pxpadding: 15px;
+            background-color;
+}
+
+h1, h: #e9ece2 {
+    color: #0f;
+            border-radius: 8px;
+        056b3;
+}}
+        .summary-section h3
+
+.form-section, .list-section, .summary-section { {
+            margin-top: 0;
+    margin-bottom: 30px;
+
+        }
+    </    border-bottom:style>
+</head>
+<body>
+    <div 1px solid #eee class="container">;
+    padding-bottom: 
+        <h1>Controle de Clientes20px;
+}
+
+form</h1>
+
+        <section id="cadastro-cliente label {
+    display">
+            <h2>Cadastrar Novo Cliente</h2>
+            : block;
+    margin-bottom: 5px<form id="form;
+    font-weight: bold;
+}
+
+-cadastro">
+                <div>
+                    <label forform input[type="text"],
+="nome">Nome:</label>
+                    <input typeform input[type="email"],
+form input[type="text" id="nome" required="tel"] {
+    width>
+                </div>
+                <div>
+                    <label for: calc(100% - 2="endereco">Endereço2px);
+    padding: :</label>
+                    <input type10px;
+    margin-="text" id="endereco">
+                </div>
+bottom: 15px;
+    border:                 <div>
+                    <label for="email">Email1px solid #ccc;
+    border-radius::</label>
+                    <input type 4px;
+}
+
+form="email" id="email">
+                </div>
+                 button {
+    background-color:<div>
+                    <label for="telefone #007bff;
+    color: white;">Telefone:</label>
+                    <input type="
+    padding:tel" id="telefone">
+                 10px 15px;
+    border</div>
+                <div>
+                    <label: none;
+    border-radius for="cpf">CPF:</label>: 4px
+                    <input type="text";
+    cursor: pointer;
+    margin-right id="cpf">
+                </div>
+: 10                <div>
+                    px;
+}
+
+form button[type="button"]<label for="gastos">Gast {
+    backgroundos (R$):</label>-color: #6c757
+                    <input type="number"d;
+}
+
+form button: id="gastos" step="0hover {
+    opacity.01" value="0">
+                </div>
+: 0.9;
+}
+
+table {
+                <button type="submit">Cadastrar Cliente</button>
+            </form>
+        </section>
+
+        <section id    width: ="lista-clientes">
+            <h2>100%;
+    border-Lista de Clientes</h2>
+            <table id="tcollapse: collapse;
+    margin-top: 2abela-clientes">
+                <thead>
+0px;
+}
+
+table                    <tr>
+                        <th>Nome</th>
+ th, table td {
+                            <th>Endereço</th>
+                        border: 1px<th>Email</th>
+                        <th>Telefone</th>
+                        <th>CPF</th>
+                         solid #ddd;
+    padding: 8px;
+    text-<th>Gastos (R$)</th>
+align: left;
+}
+
+table                        <th>Ações</th>
+                    </tr> th {
+    background-color: #f2f
+                </thead>
+                <tbody>
+                    <!-- Dados dos2f2;
+    color: #55 clientes serão inseridos aqui via5;
+}
+
+table tr JavaScript -->
+                </tbody>
+            </table>:nth-child(even) {
+        </section
+    background-color: #f>
+
+        <section id="res9f9f9;
+}umo-gastos" class="summary
+
+table tr:hover {
+    background-color:-section">
+ #f1            <h2>Resumo de Gastos por Cliente</h2>
+            <f1f1;
+}
+
+.actions button {
+    background-div id="resumo-gastos-color: #2clientes">
+                <!--8a745; /* Resumo dos gastos será Edit */
+    color: white;
+ inserido aqui via JavaScript -->
+                    padding: <p>N5px 1enhum cliente cadastrado ainda.</p>
+            </div>0px;
+    border: none;
+    border
+            <h3>Gasto Total da-radius: 3px;
+    cursor: pointer Base de Clientes: <;
+    margin-right: 5px;
+span id="gasto-total">}
+
+.actions button.R$ 0.00</span></h3>delete {
+    background-color: #dc35
+        </section>
+    </div>45; /* Delete */
+}
+
+.actions button
+
+    <script>:hover {
+    opacity: 
+        // Array para armazenar os dados dos clientes
+0.9;        let clientes = [];
+
+        // Função para adicionar
+}
+
+#searchInput {
+     um novo cliente
+        function adicionarCliente(event) {width: calc(100% - 22px);
+    padding: 
+            event.preventDefault(); // Impede o recarreg10px;
+    margin-bottom: 1amento da página
+
+            const nome =5px;
+    border:  document.getElementById('1px solid #ccc;
+    border-radius:nome').value;
+            const endereco = document.getElementById 4px;
+}
+('endereco').value;
+            const```
+
+**`script.js` (L email = document.getElementById('email').ógica do Aplicativo)**
+
+```javascript
+document.addEventListener('DOMContentLoaded', ()value;
+            const telefone = document.getElementById('telefone => {
+    const customerForm =').value;
+            const cpf = document.getElementById('cpf').value; document.getElementById('customerForm');
+    const customerId
+            const gastos = parseFloat(document.getElementById('gastInput = document.getElementById('customerId');
+    const nameos').value);
+
+            const novoInput = document.getElementById('name');
+    const addressCliente = {
+                id: Date.now(), // ID único para cadaInput = document.getElementById('address');
+    const email cliente
+                nome,
+                endereco,Input = document.getElementById('email');
+                email,
+                telefone,
+    const phoneInput = document.getElementById('phone');
+                cpf,
+                gastos
+            };
+
+
+    const cpf            clientes.push(novoCliente);
+            salInput = document.getElementById('cpf');
+    const expensesvarClientes(); // Salva os clientesInput = document.getElementById('expenses');
+    const clear no localStorage
+            renderizarFormButton = document.getElementById('clearClientes();
+            renderizarFormButton');
+    const customerTableBody = document.querySelector('#customerTable tbody');
+    const expensesSummaryList = document.getElementById('expensesSummary');
+    const searchInput = document.getElementById('searchInput');
+
+    let customers = JSON.parse(localStorage.getItem('customers')) || [];
+
+    function saveCustomers() {
+        localStorage.setItem('customers', JSON.stringify(customers));
+    }
+
+    function calculateTotalExpenses(expenseString) {
+        if (!expenseString) return 0;
+        const expensesArrayResumoGastos();
+            document.getElementById('form-cadastro').reset(); // Limpa o formulário
+        }
+
+        // Função para renderizar a lista de clientes na tabela
+        function renderizarClientes() {
+            const tabelaBody = expenseString.split(',').map(e => parseFloat = document.querySelector('#tabela-clientes tbody');
+            tabelaBody.innerHTML = ''; // Limpa a tabela antes de renderizar novamente
+
+            clientes.forEach(cliente => {
+                const row = tabelaBody.insertRow();
+(e.trim()));
+        return                row.insertCell().textContent = cliente expensesArray.reduce((sum, current.nome;
+                row.insertCell().textContent = cliente) => sum + (.endereco;
+                row.insertCellisNaN(current) ? 0 : current), 0().textContent = cliente.email;
+                row.insertCell().textContent = cliente.telefone;
+);
+    }                row.insertCell().textContent = cliente
+
+    function renderCustomers(filter = '') {
+        customerTableBody.innerHTML =.cpf;
+                row.insertCell '';
+        expensesSummaryList.innerHTML = '';
+
+        ().textContent = `R$ ${cliente.gastos.const filteredCustomers =toFixed(2)}`; customers.filter(customer =>
+            customer.name
+
+                const acoesCell = row..toLowerCase().includes(filter.toLowerCase()) ||
+            insertCell();
+                const btnEditar = document.customer.cpf.includes(filter)createElement('button');
+                btnEditar.textContent = 'Editar';
+                btnEditar.style
+        );
+
+        filteredCustomers.forEach(customer => {
+            const row.marginRight = '5 = customerTableBody.insertRow();px';
+                btnEditar.onclick
+            row.insertCell().textContent = customer.name = () => editarCliente(cliente.id);
+                ;
+            row.insertCell().textContent = customer.addressacoesCell.appendChild(btnEditar);
+
+;
+            row.insertCell().textContent = customer.email                const btnEx;
+            row.insertCell().textContentcluir = document.createElement('button = customer.phone;
+            row.insertCell().textContent');
+                btnExcluir. = customer.cpf;
+            consttextContent = 'Excluir';
+                btnExcl totalExpenses = calculateTotalExpenses(customeruir.style..expenses).toFixed(2);
+            row.backgroundColor = '#dc3545';
+                btnExcluir.insertCell().textContent = `R$ ${totalstyle.marginExpenses}`;
+
+            const actionsCell = row.insertCell();Right = '5px';
+                btnExcluir
+            const editButton = document.createElement('button');.onclick = () => excluirCliente(cliente.id);
+            editButton.textContent = '
+                acoesCell.appendChild(btnEditar';
+            Excluir);
+
+                const btneditButton.addEventListener('click', () => editCustomer(AdicionarGasto =customer.id));
+             document.createElement('button');
+                actionsCell.appendChild(editButton);
+
+            const deletebtnAdicionarGasto.textContent =Button = document.createElement('button');
+            deleteButton 'Add Gasto';
+                btnAdicionar.textContent = 'Excluir';
+Gasto.style.backgroundColor = '#ff            deleteButton.classList.add('c107';
+                btndelete');
+            deleteButton.addEventListener('click', ()AdicionarGasto.style.color => deleteCustomer( = '#333';customer.id));
+            actionsCell
+                btnAdicionarGasto..appendChild(deleteButton);
+
+            // Resonclick = () => adicionarGasto(cliente.id);umo de gastos
+            const summary
+                acoesCell.appendChild(btnItem = document.createElement('li');AdicionarGasto);
+            });
+            summaryItem.textContent = `${
+        }
+
+        // Função paracustomer.name} (CPF: ${ editar um cliente (simplcustomer.cpf}): R$ ${totalificada paraExpenses}`;
+            expensesSummaryList.appendChild(summaryItem demonstração)
+        function editarCliente(id) {);
+        });
+            const cliente
+    }
+
+    function addOrUpdate = clientes.find(cCustomer(event) {
+        event => c.id === id);
+            if (cliente.preventDefault();
+
+        const newCustomer = {
+) {
+                // Pre            id: customerIdInput.valueencher o formulário com ? parseInt(customerIdInput os dados do cliente para edição
+                .value) : Date.now(),
+document.getElementById('nome').value = cliente            name: nameInput.value,.nome;
+                document.getElementById
+            address: addressInput.value,
+            email('endereco').value = cliente.endereco;
+                document: emailInput.value,
+            .getElementById('emailphone: phoneInput.value,
+').value = cliente.email;
+            cpf: cpfInput.value,                document.getElementById('telefone').value
+            expenses: expensesInput.value,
+        }; = cliente.telefone;
+                document
+
+        if (customerIdInput.value.getElementById('cpf').value = cliente.cpf;
+                document.getElementById) {
+            // Atualizar cliente existente
+            customers('gastos').value = cliente.gastos;
+
+ = customers.map(customer =>
+                customer.id                // Em um app real, === newCustomer. você mudaria o botãoid ? newCustomer : customer
+            );
+        } de "Cadastrar" para else {
+            // Adicionar novo "Atualizar"
+                // e teria cliente
+            customers.push(newCustomer);
+         uma lógica para atualizar o}
+
+        saveCustomers();
+        renderCustomers();
+ cliente no array.
+                alert('Func        customerForm.reset();ionalidade de edição: Pre
+        customerIdInput.value = ''; // Limpaencha o formulário e o ID para garantir que o próximo seja recadastre para uma adição
+    } atualizar (ou implement
+
+    function editCustomer(id) {
+        conste uma lógica de customer = customers.find(c => atualização mais robusta).');
+ c.id === id);
+                        // Para uma ediçãoif (customer) {
+            customerId real, você precisaria deInput.value = customer.id;
+            nameInput um botão de "Atualizar"
+                //.value = customer.name;
+            addressInput. e lógica para removervalue = customer. o cliente antigo e adicionar o novoaddress;
+            emailInput.value = customer.email.
+                // Ou;
+            phoneInput.value =, idealmente, um modal customer.phone;
+            cpfInput de edição.
+            }
+        .value = customer.cpf;
+            expensesInput.}
+
+        //value = customer. Função para adicionar gasto a um clienteexpenses;
+        }
+    } existente
+
+    function deleteCustomer(id)
+        function adicionarGasto(id {
+        if () {
+            const novoconfirm('Tem certeza que deseja excluir este cliente?')) {Gasto = parseFloat
+            customers = customers.filter(customer => customer.(prompt("Informe o valor do novo gasto:id !== id);
+            saveCustomers"));
+            if();
+            render (!isNaN(novoGCustomers();
+        }
+    }
+
+    function clearasto) && novoGasto > Form() {
+        customerForm.0) {
+                const clienteIndex = clientes.findIndexreset();
+        customerIdInput.value = '';
+    (c => c.id === id);
+                if}
+
+    // Event Listeners
+    customer (clienteIndex > -1) {Form.addEventListener('submit', addOrUpdateCustomer);
+
+                    clientes[clienteIndex].gastos += novoG    clearFormButton.addEventListener('click', clearForm);asto;
+                    salvarClientes();
+    searchInput.addEventListener('keyup',
+                    renderizarClientes();
+                     (event) => {
+        renderrenderizarResumoGastos();
+Customers(event.target.value);                    alert(`Gasto
+    });
+
+ de    // Renderiza R$ ${novoGasto.toFixed(2)} adicion os clientes na primeira carga
+    renderCustomersado ao cliente ${clientes[clienteIndex].nome}.`);
+                }
+            } else if (novo();
+});
